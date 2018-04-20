@@ -9,7 +9,7 @@ Calls draw function in all gamepieces
 
 * void **addGP(** [Gamepiece](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Gamepiece) *gp **)**
 
-Returns a pointer to the Game instance. If there is none it creates one.
+Adds gamepiece to vector gp.
 
 
 * Game* **getGame()**
@@ -28,7 +28,7 @@ Calls update function in all gamepieces. Passes milliseconds elapsed since last 
 
 * vector<[Gamepiece](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Gamepiece) * > **gp**
 
-Vector of all gamepieces instanciated
+Vector of all gamepieces instanciated.
 
 * Game ***instance** static
 
