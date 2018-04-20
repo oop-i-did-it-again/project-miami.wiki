@@ -17,8 +17,10 @@ Called every frame. Number of milliseconds passed since last call is passed in.
 
 ### Class Functions
 * void **setGM(** Game \*gm **)** static
+
 Sets reference to game manager. Gamepieces are tracked by the Game class. They are added on creation.
 
 ### Class Members
 * Game \***gm** static
+
 Pointer to game manager object
