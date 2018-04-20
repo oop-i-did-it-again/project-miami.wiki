@@ -1,3 +1,5 @@
+**Inherited by:** Entity
+
 ### Description
 Base class for all non built-in types.
 
