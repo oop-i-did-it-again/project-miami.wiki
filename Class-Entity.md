@@ -2,5 +2,5 @@
 
 **Inherited by:** Player, Projectile
 
-###Description
+### Description
 Base class for all objects with hitboxes
