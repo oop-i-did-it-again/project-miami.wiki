@@ -26,7 +26,7 @@ Calls update function in all gamepieces. Passes milliseconds elapsed since last 
 
 ### Class Members
 
-* vector<[Gamepiece](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Gamepiece) * > gp
+* vector<[Gamepiece](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Gamepiece) * > **gp**
 
 Vector of all gamepieces instanciated
 
