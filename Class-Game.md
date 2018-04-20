@@ -30,6 +30,6 @@ Calls update function in all gamepieces. Passes milliseconds elapsed since last 
 
 Vector of all gamepieces instanciated
 
-* Game /***instance** static
+* Game ***instance** static
 
 Reference to self
