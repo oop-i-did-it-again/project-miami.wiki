@@ -15,6 +15,6 @@ Returns a pointer to the Game instance. If there is none it creates one.
 
 Return a pointer to the player object.
 
-* void **update(int delta)**
+* void **update(**int delta**)**
 
 Calls update function in all gamepieces. Passes milliseconds elapsed since last call.
