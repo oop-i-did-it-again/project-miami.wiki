@@ -1,6 +1,9 @@
-* Actor
+* [Actor](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Actor)
+* [Baddy](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Baddy)
+* [Crosshairs](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Crosshairs)
 * [Entity](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Entity)
 * [Game](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Game)
 * [Gamepiece](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Gamepiece)
-* Player
-* Projectile
+* [Player](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Player)
+* [Projectile](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Projectile)
+* [Wall](https://github.com/oop-i-did-it-again/project-miami/wiki/Class-Wall)
