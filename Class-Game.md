@@ -2,7 +2,7 @@
 Game manager singleton.
 
 
-### Member Functions
+### Methods
 * void **draw()**
 
 Calls draw function in all gamepieces
